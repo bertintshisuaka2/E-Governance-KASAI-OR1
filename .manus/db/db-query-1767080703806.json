@@ -1,0 +1,18 @@
+{
+  "query": "SELECT id, username, name, role, status, passwordHash IS NOT NULL as has_password FROM users LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.544026ea5b76 --database CrXUEw4qjc7jPcM54SUAwc --execute SELECT id, username, name, role, status, passwordHash IS NOT NULL as has_password FROM users LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "username": "NULL",
+      "name": "Bertin Tshisuaka",
+      "role": "admin",
+      "status": "pending",
+      "has_password": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tusername\tname\trole\tstatus\thas_password\n1\tNULL\tBertin Tshisuaka\tadmin\tpending\t0\n",
+  "stderr": "",
+  "execution_time_ms": 49
+}

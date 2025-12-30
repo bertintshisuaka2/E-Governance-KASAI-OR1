@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE users SET username = 'bertin', passwordHash = '888a3604acb84b3d8227778083b42d27:2a4f07e35c66e656e4fa269c59441a4704f23bb41539b848bed8e6b3c974fb22', status = 'active' WHERE id = 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.544026ea5b76 --database CrXUEw4qjc7jPcM54SUAwc --execute UPDATE users SET username = 'bertin', passwordHash = '888a3604acb84b3d8227778083b42d27:2a4f07e35c66e656e4fa269c59441a4704f23bb41539b848bed8e6b3c974fb22', status = 'active' WHERE id = 1;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 62
+}

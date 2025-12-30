@@ -1,0 +1,27 @@
+{
+  "query": "SELECT * FROM users;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.544026ea5b76 --database CrXUEw4qjc7jPcM54SUAwc --execute SELECT * FROM users;",
+  "rows": [
+    {
+      "id": "1",
+      "openId": "REbknZZJBRAeXKpcsymmA2",
+      "name": "Bertin Tshisuaka",
+      "email": "bertintshisuaka@hotmail.com",
+      "loginMethod": "apple",
+      "role": "admin",
+      "createdAt": "2025-12-28 07:40:00",
+      "updatedAt": "2025-12-30 07:41:04",
+      "lastSignedIn": "2025-12-30 07:41:04",
+      "department": "NULL",
+      "position": "NULL",
+      "phone": "NULL",
+      "username": "NULL",
+      "passwordHash": "NULL",
+      "status": "pending"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\tloginMethod\trole\tcreatedAt\tupdatedAt\tlastSignedIn\tdepartment\tposition\tphone\tusername\tpasswordHash\tstatus\n1\tREbknZZJBRAeXKpcsymmA2\tBertin Tshisuaka\tbertintshisuaka@hotmail.com\tapple\tadmin\t2025-12-28 07:40:00\t2025-12-30 07:41:04\t2025-12-30 07:41:04\tNULL\tNULL\tNULL\tNULL\tNULL\tpending\n",
+  "stderr": "",
+  "execution_time_ms": 49
+}

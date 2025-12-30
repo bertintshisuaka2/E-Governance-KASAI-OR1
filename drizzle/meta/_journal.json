@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766906550105,
+      "tag": "0000_happy_ezekiel",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766906689548,
+      "tag": "0001_lazy_madrox",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766926688955,
+      "tag": "0002_brown_secret_warriors",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1767047091157,
+      "tag": "0003_material_fantastic_four",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1767060713947,
+      "tag": "0004_nostalgic_lorna_dane",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1767079686815,
+      "tag": "0005_fixed_rachel_grey",
+      "breakpoints": true
+    }
+  ]
+}
